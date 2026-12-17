@@ -1,11 +1,11 @@
 {
-  "version": "0.2.3",
-  "notes": "AGAZ Pharmacy ERP 0.2.3",
-  "pub_date": "2026-12-17T08:11:49.7806616Z",
+  "version": "0.2.4",
+  "notes": "AGAZ Pharmacy ERP 0.2.4",
+  "pub_date": "2026-12-17T08:56:04.9351980Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRENVMmhsTmhZM2JxUlNZR2REOVgyUzNJYlk2bS9iazZWS3RvWE5qeW1WRnlTdTlrRjhFa2VBaDNXcmxvbXZieURwOHdnQmExa2xRUEtocUxqSm8weHpkWC9nOXNNamdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk1MTA2CWZpbGU6QUdBWiBFUlBfMC4yLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4zCkh3eVBacUJoTmhXMjI4RVBuUml2dFBHbU1iL3NqdGMrRDhUNHIyWDRVNHBWb0NrdWtEV05raW1wQ3JvU1I5aUhLZmJCLzhyQkxxSHpXTUV2WDI1dERBPT0K",
-      "url": "https://github.com/abrhm816/AGAZ-P-Updates/releases/download/v0.2.3/AGAZ-ERP-0.2.3-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRENVMmhsTmhZM1d4OGpoejc0MDQ5MlYrUm1jYzJNRWJ6eUFGNExUek13WkErZk1lcjlqdFFScTNPSmt0ZTlzNUdLWFhQbmNyVkJFWllvaHE5K2s3aU9JZDM1dmJjdGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk3NzYyCWZpbGU6QUdBWiBFUlBfMC4yLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi40CjJIY2xGUkdRQVlWVSsvSTNQWjhMSHcrSC8ySVI4L1QzaUF1NDBQV1dUVHZYcE5razV2ZWVWRnBvZlN6cGVuTkhkS1d1YkVGOW9lRW5RMUFOWXRzcUN3PT0K",
+      "url": "https://github.com/abrhm816/AGAZ-P-Updates/releases/download/v0.2.4/AGAZ-ERP-0.2.4-setup.exe"
     }
   }
 }
